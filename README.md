@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # CompTox-Reproducibility-Organ-Effects
 This code accompanies the manuscript, "Reproducibility of organ-level effects in repeat dose animal studies" by Paul Friedman et al. The code walks through the data cleaning and analysis of the reproducibility of organ-level effects in the US EPA Toxicity Reference Database. Additionally, the code can be more easily browsed as a .html report (the knitted Rmarkdown), which is also accessible publicly here along with Supplemental Files: https://clowder.edap-cluster.com/datasets/646d247fe4b08a6b394d2853
 
